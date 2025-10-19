@@ -1,0 +1,67 @@
+/*整体布局*/
+.app-container{
+  max-width:900px;
+  margin:50px auto;
+  padding:30px;
+  background:white;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+/*筛选控件（FLexbox 练习）*/
+.controls-flex-container{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  padding:15px 0;
+  margin-bottom:20px;
+  border-bottom:1px solid #eee;
+}
+.controls-flex-container label{
+  margin-right:10px;
+  font-weight:bold;
+}
+.controls-flex-container select{
+  padding:8px;
+  border-radius:4px;
+  border:1px solid #ccc;
+}
+/*产品列表（GRid布局，现代布局）*/
+.product-grid-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+/*单个卡片的样式*/
+.product-card{
+  padding:20px;
+  border:1px solid #e0e0e0;
+  border-radius:8px;
+  display:flex;/*卡片内部使用Flexbox*/
+  flex-direction:column;/*垂直堆叠内容*/
+  justify-content: space-between;/*使按钮沉底*/
+  height:100%;
+  box-shadow:0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card-title{
+  color:#007bff;
+  margin-top:0;
+}
+
+.card-price{
+  font-size:1.2em;
+  font-weight:bold;
+  color:#28a745;
+  margin-bottom:15px;
+}
+
+.card-button{
+  padding:10px;
+  background-color:#007bff;
+  color:white;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  transition:background-color 0.3s;
+}
